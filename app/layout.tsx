@@ -124,6 +124,14 @@ export const metadata: Metadata = {
   description: "Reveals Chicken Road 2 winning secrets. Get 97% RTP strategies, instant withdrawal methods (JazzCash/EasyPaisa), and exclusive bonuses. Start earning today!",
   keywords: "Chicken Road 2, crash game, online casino Pakistan, how to win Chicken Road 2, Chicken Road 2 strategy, crash game tips, real money Pakistan, JazzCash casino, EasyPaisa gaming, InOut Games, crash game RTP, instant withdrawal, online betting Pakistan, casino bonus Pakistan, mobile casino, Chicken Road 2 hack, winning formula, predict crash, auto cashout, multiplayer crash game, cryptocurrency betting",
   metadataBase: new URL("https://uniformfactory.pk"),
+  images: [
+    {
+      url: "/favicon.ico",
+      width: 1200,
+      height: 630,
+      alt: "Chicken Road 2 Winning Strategies - Uniform Factory PK",
+    },
+  ],
   alternates: {
     canonical: "/",
     languages: {
