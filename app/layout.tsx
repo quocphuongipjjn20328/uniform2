@@ -278,14 +278,19 @@ export default function RootLayout({
                 //   ],
                 //   "url": "https://uniformfactory.pk/author/malika-ismail"
                 // },
-                {
-                  "@type": "Product",
-                  "name": "Chicken Road 2 Crash Game",
-                  "description": "Popular multiplayer crash game with 97% RTP and instant withdrawal features for Pakistani players",
-                  "brand": {
-                    "@type": "Brand",
-                    "name": "InOut Games"
-                  },
+                 {
+          "@type": "Product",
+          "name": "Chicken Road 2 Crash Game",
+          "description": "Popular multiplayer crash game with 97% RTP and instant withdrawal features for Pakistani players",
+          // Fixed: Added missing image field
+          "image": [
+            "https://uniformfactory.pk/baner.webp",
+            "https://uniformfactory.pk/favicon.ico"
+          ],
+          "brand": {
+            "@type": "Brand",
+            "name": "InOut Games"
+          },
                   // "review": {
                   //   "@type": "Review",
                   //   "author": {"@id": "https://uniformfactory.pk/#author-malika-ismail"},
@@ -298,14 +303,50 @@ export default function RootLayout({
                   //   }
                   // },
                   "offers": {
-                    "@type": "Offer",
-                    "availability": "https://schema.org/OnlineOnly",
-                    "price": "0",
-                    "priceCurrency": "PKR"
-                  },
-                  "operatingSystem": "Android, iOS, Web",
-                  "applicationCategory": "GameApplication"
+            "@type": "Offer",
+            "availability": "https://schema.org/OnlineOnly",
+            "price": "0",
+            "priceCurrency": "PKR",
+            // Added optional but recommended fields:
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": "0",
+                "currency": "PKR"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "PK"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": "0",
+                  "maxValue": "0"
                 },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": "0",
+                  "maxValue": "0"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "returnPolicyCategory": "https://schema.org/NonReturnable",
+              "applicableCountry": "PK"
+            }
+          },
+          "operatingSystem": "Android, iOS, Web",
+          "applicationCategory": "GameApplication",
+          // Additional recommended fields for better SEO:
+          "category": "VideoGame",
+          "playMode": "MultiPlayer",
+          "processorRequirements": "Any modern web browser",
+          "memoryRequirements": "2GB RAM"
+        },
                 // {
                 //   "@type": "Article",
                 //   "headline": "Chicken Road 2 Winning Strategies 2025 - Earn ₹50,000 Daily",
